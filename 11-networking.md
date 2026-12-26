@@ -25,6 +25,8 @@ If step 3 works and step 4 fails, the problem is DNS. If ping works but the port
 - `127.0.0.1` = this machine only. Listening on `0.0.0.0` = every IPv4 interface.
 - Private ranges: `10.0.0.0/8`, `172.16.0.0/12`, `192.168.0.0/16`.
 
+This page covers the commands. For how it all works, see [networking-notes](https://github.com/shaikahmadnawaz/networking-notes).
+
 ## Commands
 
 ```bash
