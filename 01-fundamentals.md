@@ -5,13 +5,13 @@
 - Linux is only the kernel. A distribution such as Ubuntu adds system libraries, utilities and a package manager.
 - Layers, top to bottom:
 
-```text
-Applications     nginx, docker, vim
-Shell and tools  bash, ls, grep, systemctl
-Libraries        glibc, openssl
----------------- system calls ----------------
-Kernel           processes, memory, filesystems, network, drivers
-Hardware         CPU, RAM, disk, network card
+```mermaid
+flowchart TB
+    A["Applications: nginx, docker, vim"] --> L
+    T["Shell and tools: bash, ls, grep, systemctl"] --> L
+    L["Libraries: glibc, openssl"] -- system calls --> K
+    K["Kernel: processes, memory, filesystems, network, drivers"] --> H
+    H["Hardware: CPU, RAM, disk, network card"]
 ```
 
 - The kernel controls the hardware. Programs ask it for things through system calls.

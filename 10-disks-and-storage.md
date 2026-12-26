@@ -4,15 +4,19 @@
 
 A new disk takes four steps. The last one makes it survive a reboot:
 
-```text
-partition  ->  format     ->  mount  ->  /etc/fstab
-fdisk          mkfs.ext4      mount      UUID=... line
+```mermaid
+flowchart LR
+    P["Partition<br>fdisk"] --> F["Format<br>mkfs.ext4"] --> M["Mount<br>mount"] --> S["Keep it<br>/etc/fstab"]
 ```
 
 LVM adds a flexible layer, so you can grow storage later without repartitioning:
 
-```text
-disks  ->  PV (physical volume)  ->  VG (volume group, the pool)  ->  LV (logical volume)  ->  filesystem
+```mermaid
+flowchart LR
+    D1[Disk 1] --> PV1[Physical volume] --> VG[Volume group, the pool]
+    D2[Disk 2] --> PV2[Physical volume] --> VG
+    VG --> LV1[Logical volume] --> FS1[Filesystem]
+    VG --> LV2[Logical volume] --> FS2[Filesystem]
 ```
 
 - Names: `/dev/sda` is a disk, `/dev/sda1` its first partition. NVMe: `/dev/nvme0n1` and `/dev/nvme0n1p1`.
