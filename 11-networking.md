@@ -119,4 +119,4 @@ It may be bound to `127.0.0.1`, or a firewall or cloud security group blocks the
 
 ---
 
-[Previous: Monitoring](09-monitoring.md) · [Home](README.md) · [Next: Disks and storage](11-disks-and-storage.md)
+[Previous: Disks and storage](10-disks-and-storage.md) · [Home](README.md) · [Cheatsheet](cheatsheet.md)

@@ -116,4 +116,4 @@ No. SSH keys, running sessions and cron jobs remain. Expire the account with `us
 
 ---
 
-[Previous: Folder structure](03-folder-structure.md) · [Home](README.md) · [Next: Files](05-files.md)
+[Previous: Vi editor](04-vi.md) · [Home](README.md) · [Next: Permissions](06-permissions.md)

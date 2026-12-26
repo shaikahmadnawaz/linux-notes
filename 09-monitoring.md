@@ -96,4 +96,4 @@ CPUs are idle because work is waiting on disk. Check `iostat -xz 1`, and `iotop`
 
 ---
 
-[Previous: Processes](08-processes.md) · [Home](README.md) · [Next: Networking](10-networking.md)
+[Previous: Processes](08-processes.md) · [Home](README.md) · [Next: Disks and storage](10-disks-and-storage.md)

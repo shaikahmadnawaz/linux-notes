@@ -135,4 +135,4 @@ Use the emergency shell or rescue mode, run `mount -o remount,rw /`, fix or comm
 
 ---
 
-[Previous: Networking](10-networking.md) · [Home](README.md) · [Cheatsheet](cheatsheet.md)
+[Previous: Monitoring](09-monitoring.md) · [Home](README.md) · [Next: Networking](11-networking.md)

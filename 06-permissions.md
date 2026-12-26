@@ -118,4 +118,4 @@ Files 600, directories 700.
 
 ---
 
-[Previous: Vi editor](06-vi.md) · [Home](README.md) · [Next: Processes](08-processes.md)
+[Previous: Users and groups](05-users-and-groups.md) · [Home](README.md) · [Next: Packages](07-packages.md)

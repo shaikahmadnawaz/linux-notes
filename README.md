@@ -17,16 +17,16 @@ The night before an interview, read the gotchas and quizzes. With five minutes l
 | # | Topic | Covers |
 |---|---|---|
 | 01 | [Fundamentals](01-fundamentals.md) | Kernel, shell, distros, why servers run Linux |
-| 02 | [Packages](02-packages.md) | apt, dnf, pacman, zypper, repositories |
-| 03 | [Folder structure](03-folder-structure.md) | What lives in `/etc`, `/var`, `/proc` and the rest |
-| 04 | [Users and groups](04-users-and-groups.md) | useradd, passwd, usermod, sudo |
-| 05 | [Files](05-files.md) | Create, copy, view, redirect, find, grep |
-| 06 | [Vi editor](06-vi.md) | Modes, movement, editing, search and replace |
-| 07 | [Permissions](07-permissions.md) | chmod, chown, umask, SUID, SGID, sticky bit |
+| 02 | [Folder structure](02-folder-structure.md) | What lives in `/etc`, `/var`, `/proc` and the rest |
+| 03 | [Files](03-files.md) | Create, copy, view, redirect, find, grep |
+| 04 | [Vi editor](04-vi.md) | Modes, movement, editing, search and replace |
+| 05 | [Users and groups](05-users-and-groups.md) | useradd, passwd, usermod, sudo |
+| 06 | [Permissions](06-permissions.md) | chmod, chown, umask, SUID, SGID, sticky bit |
+| 07 | [Packages](07-packages.md) | apt, dnf, pacman, zypper, repositories |
 | 08 | [Processes](08-processes.md) | ps, signals, jobs, nice, systemctl |
 | 09 | [Monitoring](09-monitoring.md) | CPU, memory, disk, logs |
-| 10 | [Networking](10-networking.md) | ip, ss, DNS, curl, troubleshooting order |
-| 11 | [Disks and storage](11-disks-and-storage.md) | Partition, format, mount, fstab, LVM, swap |
+| 10 | [Disks and storage](10-disks-and-storage.md) | Partition, format, mount, fstab, LVM, swap |
+| 11 | [Networking](11-networking.md) | ip, ss, DNS, curl, troubleshooting order |
 
 ## Lab machine
 
@@ -36,7 +36,7 @@ You need [Docker](https://docs.docker.com/get-started/get-docker/) on Windows, m
 docker run -it --rm ubuntu:24.04 bash
 ```
 
-Lab 11 needs an extra flag, which is given on that page. `systemctl` and `journalctl` do not work in a plain container, so practise those in WSL2 or a VM.
+Lab 10 needs an extra flag, which is given on that page. `systemctl` and `journalctl` do not work in a plain container, so practise those in WSL2 or a VM.
 
 ## Contributing
 

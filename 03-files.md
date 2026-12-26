@@ -104,4 +104,4 @@ A hard link is another name for the same inode, so the data survives deleting th
 
 ---
 
-[Previous: Users and groups](04-users-and-groups.md) · [Home](README.md) · [Next: Vi editor](06-vi.md)
+[Previous: Folder structure](02-folder-structure.md) · [Home](README.md) · [Next: Vi editor](04-vi.md)

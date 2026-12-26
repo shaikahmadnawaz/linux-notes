@@ -121,4 +121,4 @@ It is probably in state `D`, stuck in the kernel waiting on something like a dea
 
 ---
 
-[Previous: Permissions](07-permissions.md) · [Home](README.md) · [Next: Monitoring](09-monitoring.md)
+[Previous: Packages](07-packages.md) · [Home](README.md) · [Next: Monitoring](09-monitoring.md)

@@ -83,4 +83,4 @@ It throws away whatever is written to it, for example `command > /dev/null 2>&1`
 
 ---
 
-[Previous: Packages](02-packages.md) · [Home](README.md) · [Next: Users and groups](04-users-and-groups.md)
+[Previous: Fundamentals](01-fundamentals.md) · [Home](README.md) · [Next: Files](03-files.md)

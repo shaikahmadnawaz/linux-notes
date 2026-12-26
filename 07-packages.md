@@ -79,4 +79,4 @@ Each RUN is a cached layer. If they are separate, a stale cached list can be use
 
 ---
 
-[Previous: Fundamentals](01-fundamentals.md) · [Home](README.md) · [Next: Folder structure](03-folder-structure.md)
+[Previous: Permissions](06-permissions.md) · [Home](README.md) · [Next: Processes](08-processes.md)

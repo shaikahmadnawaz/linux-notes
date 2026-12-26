@@ -88,4 +88,4 @@ A container shares the host's kernel and brings only its own files and tools. A 
 
 ---
 
-[Home](README.md) · [Next: Packages](02-packages.md)
+[Home](README.md) · [Next: Folder structure](02-folder-structure.md)
