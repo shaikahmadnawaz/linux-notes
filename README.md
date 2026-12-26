@@ -36,14 +36,6 @@ You need [Docker](https://docs.docker.com/get-started/get-docker/) on Windows, m
 docker run -it --rm ubuntu:24.04 bash
 ```
 
-If you want one machine that keeps your work between sessions, create it once and go back in whenever you like. Files in `/data` survive even if you delete the container:
-
-```bash
-docker run -dit --name linux-box --hostname linux-box -v linux-data:/data ubuntu:24.04
-docker exec -it linux-box bash    # open a shell in it
-docker start linux-box            # if it was stopped
-```
-
 Lab 11 needs an extra flag, which is given on that page. `systemctl` and `journalctl` do not work in a plain container, so practise those in WSL2 or a VM.
 
 ## Contributing

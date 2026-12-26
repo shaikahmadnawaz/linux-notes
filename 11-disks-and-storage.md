@@ -30,7 +30,6 @@ df -hT                            # space and filesystem type
 
 # new disk
 fdisk /dev/sdb                    # g new GPT table, n new partition, p print, w write, q quit without saving
-parted /dev/sdb                   # alternative to fdisk, writes each change immediately
 mkfs.ext4 /dev/sdb1               # or mkfs.xfs
 mkdir -p /data
 mount /dev/sdb1 /data

@@ -29,8 +29,6 @@ Hardware         CPU, RAM, disk, network card
 | Alpine | Tiny, popular for container images |
 | Kali | Security testing |
 
-The kernel source is at [git.kernel.org](https://git.kernel.org/), with a mirror on [GitHub](https://github.com/torvalds/linux).
-
 ## Commands
 
 ```bash

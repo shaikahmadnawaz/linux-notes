@@ -26,7 +26,6 @@ ln -s /real/path link             # symlink
 # view
 cat f ; tac f                     # tac prints the last line first
 less f                            # scroll, / to search, q to quit
-more f                            # older pager, less does everything it does
 nano f                            # simple editor, Ctrl+O saves, Ctrl+X quits
 head -n 20 f ; tail -n 20 f
 tail -F app.log                   # follow, survives log rotation
