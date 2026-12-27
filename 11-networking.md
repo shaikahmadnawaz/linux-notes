@@ -54,6 +54,8 @@ scp file user@host:/tmp/
 rsync -av dir/ user@host:/backup/dir/
 ```
 
+For keys, `~/.ssh/config` and server settings, see [SSH](12-ssh.md).
+
 `ss -tulnp` = **t**cp, **u**dp, **l**istening, **n**umeric, **p**rocess.
 
 | File | Holds |
@@ -121,4 +123,4 @@ It may be bound to `127.0.0.1`, or a firewall or cloud security group blocks the
 
 ---
 
-[Previous: Disks and storage](10-disks-and-storage.md) · [Home](README.md) · [Cheatsheet](cheatsheet.md)
+[Previous: Disks and storage](10-disks-and-storage.md) · [Home](README.md) · [Next: SSH](12-ssh.md)
