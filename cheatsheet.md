@@ -10,6 +10,7 @@ apt update                        # refresh list
 apt upgrade                       # install newer versions
 apt install X ; apt purge X
 dpkg -S /path                     # which package owns this file
+export PATH="$PATH:/opt/app/bin"  # keep it in ~/.profile
 ```
 
 ### [Folders](02-folder-structure.md)
@@ -58,6 +59,7 @@ pgrep -af name
 kill PID                          # only if it will not stop: kill -9 PID
 systemctl enable --now nginx
 journalctl -u nginx -e
+cat /proc/PID/limits ; ls /proc/PID/fd | wc -l    # too many open files?
 ```
 
 Exit 137 = SIGKILL (often out of memory) · 143 = SIGTERM
@@ -95,6 +97,26 @@ ss -tulnp                         # what is listening here
 ```
 
 Refused = usually nothing listening · Timed out = usually a firewall or wrong IP
+
+### [SSH](12-ssh.md)
+
+```bash
+ssh-keygen -t ed25519 ; ssh-copy-id user@host
+ssh -J user@bastion user@10.0.1.5 # jump host
+ssh -v user@host                  # why is it refused?
+sshd -t && systemctl reload ssh   # check first, keep a session open
+```
+
+700 `~/.ssh` · 600 private key and `authorized_keys`
+
+### [Your own service](13-services.md)
+
+`/etc/systemd/system/myapp.service` needs `ExecStart`, `User`, `Restart=on-failure` and `WantedBy=multi-user.target`
+
+```bash
+systemctl daemon-reload && systemctl enable --now myapp
+systemctl edit nginx              # change a packaged service
+```
 
 ---
 
