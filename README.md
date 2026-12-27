@@ -28,6 +28,8 @@ The night before an interview, read the gotchas and quizzes. With five minutes l
 | 10 | [Disks and storage](10-disks-and-storage.md) | Partition, format, mount, fstab, LVM, swap |
 | 11 | [Networking](11-networking.md) | ip, ss, DNS, curl, troubleshooting order |
 
+Once you are comfortable with the commands, go on to [shell-scripting-notes](https://github.com/shaikahmadnawaz/shell-scripting-notes).
+
 ## Lab machine
 
 You need [Docker](https://docs.docker.com/get-started/get-docker/) on Windows, macOS or Linux. The labs run as root in an Ubuntu container that is deleted when you type `exit`. Start a new one for each lab:
