@@ -30,7 +30,7 @@ The night before an interview, read the gotchas and quizzes. With five minutes l
 | 12 | [SSH](12-ssh.md) | Keys, config file, jump hosts, safer servers |
 | 13 | [Services](13-services.md) | Writing systemd units, restarts, drop-ins |
 
-Once you are comfortable with the commands, go on to [shell-scripting-notes](https://github.com/shaikahmadnawaz/shell-scripting-notes).
+Once you are comfortable with the commands, go on to [shell-scripting-notes](https://github.com/shaikahmadnawaz/shell-scripting-notes). For containers, see [docker-notes](https://github.com/shaikahmadnawaz/docker-notes).
 
 ## Lab machine
 
